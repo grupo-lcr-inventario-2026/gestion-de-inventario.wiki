@@ -1,10 +1,10 @@
 Integrantes
 
-- Diego Córdoba – usuarioGitHub
-- Matías Rodríguez – usuarioGitHub
-- Facundo Rodríguez – usuarioGitHub
-- Carolina Lanfranco – usuarioGitHub
-- Julia Lanfranco – tuUsuarioGitHub
+- Diego Córdoba – DiegoNicolasCordoba
+- Matías Rodríguez – MatiasRodriguez21
+- Facundo Rodríguez – Facu-Rgz
+- Carolina Lanfranco – LanfrancoCarolina
+- Julia Lanfranco – JuliaLanfranco
 
 ## Novedades
 - [13/04/2026] Se conformó el equipo.
