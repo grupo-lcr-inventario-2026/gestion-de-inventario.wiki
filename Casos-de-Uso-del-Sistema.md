@@ -10,4 +10,3 @@ Casos de uso desarrollados:
 Enlaces:
 
 - Documento Casos de Uso: [link]
-- Diagramas UML: [link]
