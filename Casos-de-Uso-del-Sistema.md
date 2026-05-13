@@ -3,7 +3,7 @@ Los siguientes casos de uso representan las funcionalidades principales del sist
 Cada caso de uso incluye su descripción, actores involucrados, precondiciones, flujo principal y flujos alternativos.
 Casos de uso desarrollados:
 
-- Registro de usuario e inicio de sesión
+- Registro e inicio de sesión
 - Registro y gestión de productos
 - Control y actualización de stock
 
