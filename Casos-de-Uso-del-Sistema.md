@@ -8,4 +8,4 @@ Casos de uso desarrollados:
 - Control y actualización de stock
 
 Enlace:
- [- Documento Casos de Uso:] (https://docs.google.com/document/d/1jXji7AffJWU1lM1lLeXAKUbhuvC9pr0O/edit#heading=h.q35ariv9q0u7)
+[Documento casos de uso](https://docs.google.com/document/d/1jXji7AffJWU1lM1lLeXAKUbhuvC9pr0O/edit#heading=h.q35ariv9q0u7)
