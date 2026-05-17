@@ -7,5 +7,5 @@ Casos de uso desarrollados:
 - Registro y gestión de productos
 - Control y actualización de stock
 
-Enlaces:
- [- Documento Casos de Uso:](https://docs.google.com/document/d/1jXji7AffJWU1lM1lLeXAKUbhuvC9pr0O/edit#heading=h.q35ariv9q0u7)
+Enlace:
+ [- Documento Casos de Uso:] (https://docs.google.com/document/d/1jXji7AffJWU1lM1lLeXAKUbhuvC9pr0O/edit#heading=h.q35ariv9q0u7)
