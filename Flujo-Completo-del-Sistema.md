@@ -1,0 +1,3 @@
+A continuación, se detalla el recorrido integrado de la aplicación que describe la experiencia del usuario de punta a punta. Este apartado conecta de forma directa la secuencia de navegación de nuestras pantallas HTML maquetadas (desde el acceso público hasta el panel de administración privado) con la lógica interna de los casos de uso, garantizando la coherencia arquitectónica del software.
+
+Enlace: https://docs.google.com/document/d/1213IDgkR6rPYns4qSJmUTU8RqkvHaCssP21pLWVD9Sc/edit?usp=sharing
