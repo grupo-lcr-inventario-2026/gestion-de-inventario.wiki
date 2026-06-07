@@ -9,3 +9,5 @@ Casos de uso desarrollados:
 
 Enlace:
 [Documento casos de uso](https://docs.google.com/document/d/1jXji7AffJWU1lM1lLeXAKUbhuvC9pr0O/edit#heading=h.q35ariv9q0u7)
+
+[Documento casos de uso corregido] (https://docs.google.com/document/d/1YjTgvTZRdG-DeKvjzsKQz9HwHm1cz9oF/edit?usp=drive_link&ouid=114418436139418595940&rtpof=true&sd=true)
