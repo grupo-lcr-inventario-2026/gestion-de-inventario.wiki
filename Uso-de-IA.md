@@ -1,0 +1,1 @@
+Durante el desarrollo del proyecto utilizamos herramientas de inteligencia artificial (Gemini, Chat gpt). Principalmente la usamos para comprender conceptos, orientarnos en la implementación del código, detectar y corregir errores. Fue utilizada como herramienta de apoyo. 
